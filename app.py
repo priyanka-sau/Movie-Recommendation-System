@@ -21,8 +21,8 @@ movie_links = {
     "The Dark Knight": "https://www.imdb.com/title/tt0468569/",
     "Iron Man": "https://www.imdb.com/title/tt0371746/",
     "Avengers: Endgame": "https://www.imdb.com/title/tt4154796/",
-    "Falcon Rising": "https://new17.hdhub4u.cl/nayyi-navelli-2026-hindi-webrip-full-movie/",
-    "Batman": "https://new17.hdhub4u.cl/maatrubhumi-2026-hindi-hdtc-full-movie/"
+    "Falcon Rising": "https://www.imdb.com/title/tt2380307/",
+    "Batman": "https://www.imdb.com/title/tt0096895/"
     
 }
 
